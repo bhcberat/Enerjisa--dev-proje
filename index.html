@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enerjisa - Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="zorunlu-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header>
+        <a href="index.html" class="logo">ENERJİSA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="abonelik_islemleri.html">Abonelik İşlemleri</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="urunler_hizmetler.html">Ürünler Hizmetler</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        
+        <div class="hero-text">
+            <h1>Enerjinizi Kolayca Yönetin!</h1>
+            <p>Müşteri hizmetleri merkezimiz ile faturalarınızı ödeyebilir, abonelik işlemlerinizi gerçekleştirebilir ve enerji tüketiminizi anlık takip edebilirsiniz.</p>
+        </div>
+
+        <div class="content-wrapper">
+            
+            <div class="side-info left-side">
+                <img src="images/enerci_tasarrufu.jpg" alt="Enerji Tasarrufu" class="side-image">
+                <p>Enerji tasarrufu, geleceğimiz için atabileceğimiz en güçlü adımdır. Doğal kaynaklarımızı korumak ve yarınlara daha yaşanabilir bir dünya bırakmak sizin elinizde.</p>
+            </div>
+
+            <div class="login-card">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="sekmeDegistir(event, 'musteri')">Müşteri Girişi</button>
+                    <button class="tab-btn" onclick="sekmeDegistir(event, 'uyeliksiz')">Müşteri Olmadan Devam Et</button>
+                </div>
+
+                <div id="musteri" class="tab-content active">
+                    <div class="form-group">
+                        <label>T.C. Kimlik / Vergi No / Müşteri No</label>
+                        <input type="text" id="tckn" placeholder="Bilgilerinizi giriniz">
+                    </div>
+                    <div class="form-group">
+                        <label>Şifreniz</label>
+                        <input type="password" id="sifre" placeholder="Şifrenizi giriniz">
+                    </div>
+                    <button class="submit-btn" style="margin-top: 10px;" onclick="girisKontrol(event)">Giriş Yap</button>
+                    
+                    <div id="giris-uyari" class="uyari-mesaji">Lütfen bilgilerin doğruluğundan emin olun</div>
+
+                    <div class="form-footer">
+                        <a href="#">Şifremi Unuttum</a> | <a href="kayit.html">Yeni Müşteri Başvurusu</a>
+                    </div>
+                </div>
+
+                <div id="uyeliksiz" class="tab-content">
+                    <button class="submit-btn-outline" onclick="window.location.href='randevu.html'">Online Randevu</button>
+                    <button class="submit-btn-outline" onclick="window.location.href='subeler.html'">En Yakın Enerjisa Şubesi</button>
+                    <button class="submit-btn" onclick="window.location.href='kayit.html'">Enerjisa Müşterisi Ol</button>
+                </div>
+            </div>
+
+            <div class="side-info right-side">
+                <h3>Görüş ve Önerileriniz İçin</h3>
+                <p class="contact-item">enerjisa65@gmail.com</p>
+                
+                <h3 style="margin-top: 20px;">Destek Hattı</h3>
+                <p class="contact-item">0999 999 99</p>
+            </div>
+
+        </div>
+
+    </main>
+    <footer>
+        <div class="footer-icerik">
+            
+            <div class="footer-sutun">
+                <h4>ENERJİSA</h4>
+                <p>İnsanı ve teknolojiyi merkeze alan yaklaşımımızla Türkiye'nin enerjisine enerji katıyor, daha aydınlık ve sürdürülebilir yarınlar için çalışıyoruz.</p>
+            </div>
+            
+            <div class="footer-sutun">
+                <h4>Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="abonelik_islemleri.html">Abonelik İşlemleri</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler_hizmetler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-sutun">
+                <h4>İletişim</h4>
+                <p style="margin-bottom: 10px;"><strong>📍 Adres:</strong> Ataşehir / İstanbul</p>
+                <p style="margin-bottom: 10px;"><strong>📞 Destek Hattı:</strong> 0999 999 99</p>
+                <p><strong>✉️ E-Posta:</strong> enerjisa65@gmail.com</p>
+            </div>
+
+        </div>
+        
+        <div class="footer-alt">
+            <p>&copy; 2026 Enerjisa. Tüm Hakları Saklıdır. | Bu site Berat BAHÇE tarafından Web Tasarım dersi ödevi olarak hazırlanmıştır.</p>
+        </div>
+    </footer>
+    ```
+
+    <script src="js/script.js"></script>
+</body>
+</html>
